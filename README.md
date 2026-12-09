@@ -10,7 +10,7 @@ Autors: **Amanda Delvere**
 - 21.py komentārs  str=a int=b float=c
  
 ## Piezīmes 
-## Skaitļu duelītis
+# Skaitļu duelītis
 
 Palaišana: `python uzdevumi/26.py`
 
